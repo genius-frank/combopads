@@ -3,7 +3,7 @@
 **ComboPads** is a full-stack real estate management web application designed to streamline estate operations—from showcasing vacant rental properties and capturing sales leads to managing properties through an integrated admin dashboard.
 
 🔗 **Live Demo:** [combopads.pages.dev](https://pages.dev)
-
+git clone https://github.com/genius-frank/combopads.git
 ---
 
 ##  Key Features
